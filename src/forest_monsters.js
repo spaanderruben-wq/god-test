@@ -270,6 +270,7 @@
   function glLod(gl, L) { if (L.gl) return L.gl; const vao = gl.createVertexArray(); gl.bindVertexArray(vao); const vb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, vb); gl.bufferData(gl.ARRAY_BUFFER, L.out, gl.DYNAMIC_DRAW);
     [[0, 3, 0], [1, 3, 12], [2, 2, 24], [3, 2, 32]].forEach(([l, n, o]) => { gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, n, gl.FLOAT, false, 40, o); });
     const hb = L.hq ? F.hqBind(gl, L.hq) : null; L.hq = null; const ib = gl.createBuffer(); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, ib); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, L.I, gl.STATIC_DRAW); gl.bindVertexArray(null); gl.bindBuffer(gl.ARRAY_BUFFER, vb); return (L.gl = { vao, vb, ib, hb }); }
+  M.bonesOf = bonesOf;
   F.dynDraw = function (st) {
     const out = [], gl = F.R && F.R.gl; if (!gl || M.off) return out;
     for (const m of M.list) { if (!m.body || m.hidden || (m !== M.active && !m.always)) continue; const d = Math.hypot(m.x - st.eye[0], m.z - st.eye[2]); if (d > 130) continue;
