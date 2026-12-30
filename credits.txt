@@ -1,0 +1,289 @@
+THE HOLLOW FOREST: THE ENDING
+
+Music
+Doom Metal Trailer - Alec_Koff (Pixabay)
+Epic FPS Doom Metal Trailer - Alec_Koff (Pixabay)
+
+Hands: MakeHuman (CC0)
+
+# Forest audio credits
+
+All sounds in `sprite/` are CC0 (public domain dedication) from Freesound.org, cut, levelled and (ambience) resampled to 22.05 kHz mono. CC0 needs no attribution; listed as thanks. Fall whoosh/thud in `src/forest_audio.js` is synthesised, no sample.
+
+| file | category | source URL | author | licence | original title |
+|---|---|---|---|---|---|
+| step_leaves_01.mp3 | step_leaves | https://freesound.org/people/AardsReal/sounds/842188/ | AardsReal | CC0 (Freesound, -hq preview mp3) | Footstep Leaves |
+| step_leaves_02.mp3 | step_leaves | https://freesound.org/people/AardsReal/sounds/842187/ | AardsReal | CC0 (Freesound, -hq preview mp3) | Footstep Leaves 2 |
+| step_leaves_03.mp3 | step_leaves | https://freesound.org/people/24srtx/sounds/62974/ | 24srtx | CC0 (Freesound, -hq preview mp3) | footsteps_leaves.wav |
+| step_leaves_04.mp3 | step_leaves | https://freesound.org/people/Nox_Sound/sounds/530384/ | Nox_Sound | CC0 (Freesound, -hq preview mp3) | Footsteps_Boots_Gritty_Ground_Stones_Leaves_Mono.wav |
+| step_leaves_05.mp3 | step_leaves | https://freesound.org/people/nathanmanaker/sounds/486953/ | nathanmanaker | CC0 (Freesound, -hq preview mp3) | forest footsteps |
+| step_leaves_06.mp3 | step_leaves | https://freesound.org/people/camdenavenue/sounds/869611/ | camdenavenue | CC0 (Freesound, -hq preview mp3) | foley, forest footsteps, crunch, dirt |
+| step_dirt_01.mp3 | step_dirt | https://freesound.org/people/BenDrain/sounds/487862/ | BenDrain | CC0 (Freesound, -hq preview mp3) | Footsteps_Dirt_Single_05.wav |
+| step_dirt_02.mp3 | step_dirt | https://freesound.org/people/BenDrain/sounds/487863/ | BenDrain | CC0 (Freesound, -hq preview mp3) | Footsteps_Dirt_Single_06.wav |
+| step_dirt_03.mp3 | step_dirt | https://freesound.org/people/BenDrain/sounds/487864/ | BenDrain | CC0 (Freesound, -hq preview mp3) | Footsteps_Dirt_Single_07.wav |
+| step_dirt_04.mp3 | step_dirt | https://freesound.org/people/BenDrain/sounds/487869/ | BenDrain | CC0 (Freesound, -hq preview mp3) | Footsteps_Dirt_Single_04.wav |
+| step_gravel_01.mp3 | step_gravel | https://freesound.org/people/Ali_6868/sounds/384880/ | Ali_6868 | CC0 (Freesound, -hq preview mp3) | Right Gravel Footstep 5 |
+| step_gravel_02.mp3 | step_gravel | https://freesound.org/people/BenDrain/sounds/488073/ | BenDrain | CC0 (Freesound, -hq preview mp3) | Footsteps_Gravel_Single_01.wav |
+| step_gravel_03.mp3 | step_gravel | https://freesound.org/people/HenKonen/sounds/682131/ | HenKonen | CC0 (Freesound, -hq preview mp3) | Footsteps Gravel 3.wav |
+| step_gravel_04.mp3 | step_gravel | https://freesound.org/people/Fission9/sounds/521588/ | Fission9 | CC0 (Freesound, -hq preview mp3) | Hiking Boot Footsteps on Gravel |
+| step_gravel_05.mp3 | step_gravel | https://freesound.org/people/soundmary/sounds/117627/ | soundmary | CC0 (Freesound, -hq preview mp3) | footsteps - gravel pavement.wav |
+| step_mud_01.mp3 | step_mud | https://freesound.org/people/BenDrain/sounds/488082/ | BenDrain | CC0 (Freesound, -hq preview mp3) | Footsteps_Mud_Single_03.wav |
+| step_mud_02.mp3 | step_mud | https://freesound.org/people/BenDrain/sounds/488068/ | BenDrain | CC0 (Freesound, -hq preview mp3) | Footsteps_Mud_01.wav |
+| step_mud_03.mp3 | step_mud | https://freesound.org/people/BenDrain/sounds/488069/ | BenDrain | CC0 (Freesound, -hq preview mp3) | Footsteps_Mud_02.wav |
+| step_mud_04.mp3 | step_mud | https://freesound.org/people/BenDrain/sounds/487874/ | BenDrain | CC0 (Freesound, -hq preview mp3) | Footsteps_Mud_04.wav |
+| step_mud_05.mp3 | step_mud | https://freesound.org/people/Nox_Sound/sounds/548384/ | Nox_Sound | CC0 (Freesound, -hq preview mp3) | Footsteps_Mountain_Boots_Mud_Mono.wav |
+| step_puddle_01.mp3 | step_puddle | https://freesound.org/people/RomanKolachnik/sounds/672205/ | RomanKolachnik | CC0 (Freesound, -hq preview mp3) | Footsteps_05.wav |
+| step_puddle_02.mp3 | step_puddle | https://freesound.org/people/ChristopherJngs/sounds/861369/ | ChristopherJngs | CC0 (Freesound, -hq preview mp3) | Splashing Footsteps Shallow Water |
+| step_puddle_03.mp3 | step_puddle | https://freesound.org/people/patchytherat/sounds/531571/ | patchytherat | CC0 (Freesound, -hq preview mp3) | squishy footsteps to walking in a puddle.wav |
+| step_wet_tarmac_01.mp3 | step_wet_tarmac | https://freesound.org/people/SpinOpel/sounds/835102/ | SpinOpel | CC0 (Freesound, -hq preview mp3) | Walking on wet asphalt |
+| step_wet_tarmac_02.mp3 | step_wet_tarmac | https://freesound.org/people/bushi3593/sounds/215990/ | bushi3593 | CC0 (Freesound, -hq preview mp3) | footsteps on wet concrete, sneakers (wind).wav |
+| step_wet_tarmac_03.mp3 | step_wet_tarmac | https://freesound.org/people/evsecrets/sounds/334457/ | evsecrets | CC0 (Freesound, -hq preview mp3) | Two people&#x27;s footsteps walking on a wet cement sidewalk.mp3 |
+| step_wood_bridge_01.mp3 | step_wood_bridge | https://freesound.org/people/OBXJohn/sounds/253090/ | OBXJohn | CC0 (Freesound, -hq preview mp3) | Footsteps over Wooden Bridge (WAV) |
+| step_wood_bridge_02.mp3 | step_wood_bridge | https://freesound.org/people/Rimmer/sounds/648337/ | Rimmer | CC0 (Freesound, -hq preview mp3) | Walking footsteps wodden bridge.wav |
+| step_wood_bridge_03.mp3 | step_wood_bridge | https://freesound.org/people/adamdavidsmith/sounds/877196/ | adamdavidsmith | CC0 (Freesound, -hq preview mp3) | Wooden Bridge Footsteps |
+| step_wood_bridge_04.mp3 | step_wood_bridge | https://freesound.org/people/OBXJohn/sounds/253092/ | OBXJohn | CC0 (Freesound, -hq preview mp3) | Multiple Footsteps over Wooden Bridge (WAV) |
+| twig_snap_01.mp3 | twig_snap | https://freesound.org/people/martian/sounds/251464/ | martian | CC0 (Freesound, -hq preview mp3) | twig snap classic.wav |
+| twig_snap_02.mp3 | twig_snap | https://freesound.org/people/alegemaate/sounds/364699/ | alegemaate | CC0 (Freesound, -hq preview mp3) | Twig Snap |
+| twig_snap_03.mp3 | twig_snap | https://freesound.org/people/Glitchedtones/sounds/322416/ | Glitchedtones | CC0 (Freesound, -hq preview mp3) | Twig Snap 05.wav |
+| twig_snap_04.mp3 | twig_snap | https://freesound.org/people/Dreadman247/sounds/841854/ | Dreadman247 | CC0 (Freesound, -hq preview mp3) | Twigs Snap Reverbed |
+| twig_snap_05.mp3 | twig_snap | https://freesound.org/people/georgesavic/sounds/593462/ | georgesavic | CC0 (Freesound, -hq preview mp3) | Breaking Twig |
+| twig_snap_06.mp3 | twig_snap | https://freesound.org/people/kyles/sounds/452570/ | kyles | CC0 (Freesound, -hq preview mp3) | branch breaking forest twig snap crunch.wav |
+| flashlight_01.mp3 | flashlight | https://freesound.org/people/Rudmer_Rotteveel/sounds/502506/ | Rudmer_Rotteveel | CC0 (Freesound, -hq preview mp3) | Small_Flashlight_Click_on_Fast.wav |
+| flashlight_02.mp3 | flashlight | https://freesound.org/people/Ralph0o7/sounds/690300/ | Ralph0o7 | CC0 (Freesound, -hq preview mp3) | Flashlight Switch Click |
+| flashlight_03.mp3 | flashlight | https://freesound.org/people/quetum/sounds/770346/ | quetum | CC0 (Freesound, -hq preview mp3) | flashlightClick |
+| flashlight_04.mp3 | flashlight | https://freesound.org/people/baidonovan/sounds/187335/ | baidonovan | CC0 (Freesound, -hq preview mp3) | Flashlight Clicking On.wav |
+| flashlight_05.mp3 | flashlight | https://freesound.org/people/Nox_Sound/sounds/557509/ | Nox_Sound | CC0 (Freesound, -hq preview mp3) | Foley_Object_Flashlight_Small_SingleButton_Mono.wav |
+| breeze_trees_01.mp3 | breeze_trees | https://freesound.org/people/nickmaysoundmusic/sounds/523376/ | nickmaysoundmusic | CC0 (Freesound, -hq preview mp3) | medium_strength_winds_through_trees_summer_ambience.wav |
+| night_forest_01.mp3 | night_forest | https://freesound.org/people/fribergmusic2024/sounds/719558/ | fribergmusic2024 | CC0 (Freesound, -hq preview mp3) | Forest At Night Ambience |
+| night_forest_02.mp3 | night_forest | https://freesound.org/people/bajko/sounds/378048/ | bajko | CC0 (Freesound, -hq preview mp3) | sfx_amb_forest_winter_night.wav |
+| owl_01.mp3 | owl | https://freesound.org/people/Breviceps/sounds/465697/ | Breviceps | CC0 (Freesound, -hq preview mp3) | Owl Hoot |
+| owl_02.mp3 | owl | https://freesound.org/people/Gerent/sounds/558397/ | Gerent | CC0 (Freesound, -hq preview mp3) | owl_hooting_000102_0145S3 002-070 000-002 037-044.wav |
+| owl_03.mp3 | owl | https://freesound.org/people/Gerent/sounds/558398/ | Gerent | CC0 (Freesound, -hq preview mp3) | owl_hooting_000102_0145S3 002-070 000-002 007-015.wav |
+| owl_04.mp3 | owl | https://freesound.org/people/Gerent/sounds/558396/ | Gerent | CC0 (Freesound, -hq preview mp3) | owl_hooting_000102_0145S3 002-070 000-002 068-074.wav |
+| fox_01.mp3 | fox | https://freesound.org/people/nielstii/sounds/554308/ | nielstii | CC0 (Freesound, -hq preview mp3) | Fox scream in the forest |
+| fox_02.mp3 | fox | https://freesound.org/people/drewtait/sounds/676376/ | drewtait | CC0 (Freesound, -hq preview mp3) | Fox Scream Mating Call |
+| crow_01.mp3 | crow | https://freesound.org/people/qubodup/sounds/813115/ | qubodup | CC0 (Freesound, -hq preview mp3) | Crow Caw |
+| crow_02.mp3 | crow | https://freesound.org/people/Jofae/sounds/361470/ | Jofae | CC0 (Freesound, -hq preview mp3) | Crow Caw |
+| crow_03.mp3 | crow | https://freesound.org/people/qubodup/sounds/855096/ | qubodup | CC0 (Freesound, -hq preview mp3) | Unusual Crow Caw Call 2 |
+| crow_04.mp3 | crow | https://freesound.org/people/egomassive/sounds/536732/ | egomassive | CC0 (Freesound, -hq preview mp3) | Caw.ogg |
+| raven_01.mp3 | raven | https://freesound.org/people/Bidone/sounds/67356/ | Bidone | CC0 (Freesound, -hq preview mp3) | Raven 2.mp3 |
+| raven_02.mp3 | raven | https://freesound.org/people/deleted_user_958643/sounds/328846/ | deleted_user_958643 | CC0 (Freesound, -hq preview mp3) | Raven call.wav |
+| raven_03.mp3 | raven | https://freesound.org/people/iwanPlays/sounds/512781/ | iwanPlays | CC0 (Freesound, -hq preview mp3) | CrowOrRaven1.wav |
+| deer_bark_01.mp3 | deer_bark | https://freesound.org/people/ferventtorpor/sounds/696776/ | ferventtorpor | CC0 (Freesound, -hq preview mp3) | Deer_Bark_5_s |
+| deer_bark_02.mp3 | deer_bark | https://freesound.org/people/Spamanator/sounds/569926/ | Spamanator | CC0 (Freesound, -hq preview mp3) | Deer barking.m4a |
+| dog_distant_01.mp3 | dog_distant | https://freesound.org/people/qubodup/sounds/813116/ | qubodup | CC0 (Freesound, -hq preview mp3) | Distant Dog Bark |
+| dog_distant_02.mp3 | dog_distant | https://freesound.org/people/rvandemark/sounds/581478/ | rvandemark | CC0 (Freesound, -hq preview mp3) | Dogs Barking in Distance_Rural.wav |
+| step_concrete_01.ogg | step_concrete (subway) | https://opengameart.org/content/footsteps-0 | gboxmikefozzy | CC0 (OpenGameArt) | 01-footstep_0 |
+| step_concrete_02.ogg | step_concrete (subway) | https://opengameart.org/content/footsteps-0 | gboxmikefozzy | CC0 (OpenGameArt) | 02-footstep |
+| step_concrete_03.ogg | step_concrete (subway) | https://opengameart.org/content/footsteps-0 | gboxmikefozzy | CC0 (OpenGameArt) | 03-footstep |
+| step_concrete_04.ogg | step_concrete (subway) | https://opengameart.org/content/footsteps-0 | gboxmikefozzy | CC0 (OpenGameArt) | 04-footstep |
+| step_leaves_07.ogg | step_leaves | https://opengameart.org/node/5701 | TinyWorlds (uploader; pack "Different steps on wood, stone, leaves, gravel and mud") | CC0 (OpenGameArt) | leaves01 |
+| step_leaves_08.ogg | step_leaves | https://opengameart.org/node/5701 | TinyWorlds (uploader; pack "Different steps on wood, stone, leaves, gravel and mud") | CC0 (OpenGameArt) | leaves02 |
+| step_mud_07.ogg | step_mud | https://opengameart.org/node/5701 | TinyWorlds (uploader; pack "Different steps on wood, stone, leaves, gravel and mud") | CC0 (OpenGameArt) | mud02 |
+| step_gravel_06.ogg | step_gravel | https://opengameart.org/node/5701 | TinyWorlds (uploader; pack "Different steps on wood, stone, leaves, gravel and mud") | CC0 (OpenGameArt) | gravel |
+| step_wood_bridge_05.ogg | step_wood_bridge | https://opengameart.org/node/5701 | TinyWorlds (uploader; pack "Different steps on wood, stone, leaves, gravel and mud") | CC0 (OpenGameArt) | wood01 |
+| step_wood_bridge_06.ogg | step_wood_bridge | https://opengameart.org/node/5701 | TinyWorlds (uploader; pack "Different steps on wood, stone, leaves, gravel and mud") | CC0 (OpenGameArt) | wood02 |
+
+## Monster sounds from the web (table version 2; `mon/`)
+
+Collected from OpenGameArt.org, Wikimedia Commons and incompetech.com without an account; the licence is what the source page itself says. Files are the previews from `soundweb/prev/` (level-matched mp3). The music files M1, M2, M3, M5 are **excerpts** of the original tracks (a 24-31 s stretch, cut at mp3 frame boundaries without re-encoding) that the game loops with a cross-fade; the old loops `h_chase*.mp3` stay as fallbacks.
+
+### Attribution required (CC BY 4.0, Kevin MacLeod, incompetech.com)
+
+Put this in the game credits (the exact block incompetech generates; only the tracks that are in the game):
+
+```
+"Chase Pulse", "Chase Pulse Faster", "Feral Chase"
+Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
+```
+
+Chase Pulse = M1.mp3 (Long neck), Chase Pulse Faster = M2.mp3 (Rock climber), Feral Chase = M3.mp3 (Spider).
+
+### Files
+
+| file | name on the sound page / board | page title | author | licence | source page |
+|---|---|---|---|---|---|
+| 110.mp3 | Dry rattle roar | Retro Monster Roar | greg300 | CC0 1.0 (public domain dedication) | https://opengameart.org/content/retro-monster-roar |
+| 113.mp3 | Thin snarl C | 16 Monster Growls | StarNinjas | CC0 1.0 (public domain dedication) | https://opengameart.org/content/16-monster-growls (zip member: monster.6.ogg) |
+| 115.mp3 | Hiss snarl | 80 CC0 creature SFX | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creature-sfx (zip member: monster_01.ogg) |
+| 124.mp3 | Enemy shriek | Enemy sounds | AbNormalHumanBeing | CC0 1.0 (public domain dedication) | https://opengameart.org/content/enemy-sounds |
+| 158.mp3 | Skitter swarm | 80 CC0 creature SFX (bug_01..bug_13 clips, mixed into one run) | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creature-sfx |
+| 159.mp3 | Skitter single | 80 CC0 creture SFX #2 | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creture-sfx-2 (zip member: bug_13.ogg) |
+| 160.mp3 | Bone rattle | Bones rattle (10 clicks, mixed into one run) | congusbongus | CC0 1.0 (public domain dedication) | https://opengameart.org/content/bones-rattle |
+| M1.mp3 (excerpt) | Chase Pulse | Chase Pulse | Kevin MacLeod | Creative Commons Attribution 4.0 (CC BY 4.0) | https://incompetech.com/music/royalty-free/music.html |
+| M2.mp3 (excerpt) | Chase Pulse Faster | Chase Pulse Faster | Kevin MacLeod | Creative Commons Attribution 4.0 (CC BY 4.0) | https://incompetech.com/music/royalty-free/music.html |
+| M3.mp3 (excerpt) | Feral Chase | Feral Chase | Kevin MacLeod | Creative Commons Attribution 4.0 (CC BY 4.0) | https://incompetech.com/music/royalty-free/music.html |
+| M5.mp3 (excerpt) | Hunter-class Lifeform | Hunter-class Lifeform | vitalezzz | CC0 1.0 (public domain dedication) | https://opengameart.org/content/hunter-class-lifeform |
+
+## Storm and forest sounds from the web (`atmo/`; in the game: 201-213, 215, 216, 219-221)
+
+Same sources and rules as above (previews from `soundweb/prev/`, all CC0 or public domain, no attribution needed; listed as thanks). Measurements in `atmo/atmo.json`.
+
+| file | name on the sound page / board | page title | author | licence | source page |
+|---|---|---|---|---|---|
+| 201.mp3 | Thunder roll A | Rain + Long Thunder | WuxiaScrub | CC0 1.0 (public domain dedication) | https://opengameart.org/content/rain-long-thunder |
+| 202.mp3 | Thunder roll B | rain and thunders | kindland | CC0 1.0 (public domain dedication) | https://opengameart.org/content/rain-and-thunders |
+| 203.mp3 | Thunder roll C | rain and thunders | kindland | CC0 1.0 (public domain dedication) | https://opengameart.org/content/rain-and-thunders |
+| 204.mp3 | Thunder rumble | Rumbling Sound Effects | bretbernhoft | CC0 1.0 (public domain dedication) | https://opengameart.org/content/rumbling-sound-effects |
+| 205.mp3 | Thunder crack | 100 CC0 SFX #2 | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/100-cc0-sfx-2 (zip member: sfx100v2_thunder_01.ogg) |
+| 206.mp3 | Pine wind A | Wind | IgnasD | CC0 1.0 (public domain dedication) | https://opengameart.org/content/wind |
+| 207.mp3 | Pine wind B | wind1 | Luke.RUSTLTD | CC0 1.0 (public domain dedication) | https://opengameart.org/content/wind1 |
+| 208.mp3 | Trunk creak | Tree Creaking | AntumDeluge | CC0 1.0 (public domain dedication) | https://opengameart.org/content/tree-creaking |
+| 209.mp3 | Trunk groan | Tree Creaking | AntumDeluge | CC0 1.0 (public domain dedication) | https://opengameart.org/content/tree-creaking |
+| 210.mp3 | Branch crack and fall | tree chop fall thud | kheetor | CC0 1.0 (public domain dedication) | https://opengameart.org/content/tree-chop-fall-thud |
+| 211.mp3 | Twig snap A | 35 wooden cracks/hits/destructions | Independent.nu (Submitted by qubodup ) | CC0 1.0 (public domain dedication) | https://opengameart.org/content/35-wooden-crackshitsdestructions |
+| 212.mp3 | Twig snap B | 35 wooden cracks/hits/destructions | Independent.nu (Submitted by qubodup ) | CC0 1.0 (public domain dedication) | https://opengameart.org/content/35-wooden-crackshitsdestructions |
+| 213.mp3 | Fern brush | 20 Rustles of dry leaves | qubodup | CC0 1.0 (public domain dedication) | https://opengameart.org/content/20-rustles-dry-leaves |
+| 214.mp3 | Undergrowth steps | Fantozzi's Footsteps (Grass/Sand & Stone) | Fantozzi (Submitted by qubodup ) | CC0 1.0 (public domain dedication) | https://opengameart.org/content/fantozzis-footsteps-grasssand-stone |
+| 215.mp3 | Laboured breath A | Breathing | Neostead | CC0 1.0 (public domain dedication) | https://opengameart.org/content/breathing |
+| 216.mp3 | Tired breath | Breathing Tired | mikeask | CC0 1.0 (public domain dedication) | https://opengameart.org/content/breathing-tired |
+| 217.mp3 | Startled gasp | grunts of male death and pain | thebardofblasphemy | CC0 1.0 (public domain dedication) | https://opengameart.org/content/grunts-male-death-and-pain |
+| 218.mp3 | Quick breath in | 80 CC0 creature SFX | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creature-sfx (zip member: breath.ogg) |
+| 219.mp3 | Thunder roll D | Thunderstorm after hot summer day 17 minutes 02 of 04 | stephan (via pdsounds.org) | Public domain | https://commons.wikimedia.org/wiki/File:Thunderstorm_after_hot_summer_day_17_minutes_02_of_04.ogg |
+| 220.mp3 | Thunder roll E | Thunderstorm after hot summer day 17 minutes 02 of 04 | stephan (via pdsounds.org) | Public domain | https://commons.wikimedia.org/wiki/File:Thunderstorm_after_hot_summer_day_17_minutes_02_of_04.ogg |
+| 221.mp3 | Thunder close | Thunderstorm after hot summer day 17 minutes 02 of 04 | stephan (via pdsounds.org) | Public domain | https://commons.wikimedia.org/wiki/File:Thunderstorm_after_hot_summer_day_17_minutes_02_of_04.ogg |
+
+## Horror sound packs (`people/h_*.mp3`; `mon/h_*.mp3`, `mon/n*.mp3`, `mon/p*.mp3`)
+
+Not from the web sources above: supplied by the maker of this game.
+
+## Monster sounds, table version 3 (17 more monsters; `mon/`)
+
+Same sources and rules as version 2: previews from `soundweb/prev/`; the licence is what the source page says. The new music files M4, M6, M7, M8, M9, M10 are **excerpts** (a 24-27 s stretch cut at mp3 frame boundaries without re-encoding, looped by the game with a 2 s cross-fade), like M1, M2, M3, M5. Sounds with the names `h_*`, `n*`, `p*` are from the horror packs (supplied by the maker of this game, no entry per file).
+
+### Attribution required (CC BY 4.0, Kevin MacLeod, incompetech.com), newly in the game
+
+Add these to the credits block above (the game's in-game credits already carry "Chase Pulse", "Chase Pulse Faster", "Feral Chase"):
+
+```
+"Zombie Chase", "Impending Boom", "The Dread", "Ossuary 6 - Air"
+Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
+```
+
+Zombie Chase = M4.mp3 (Antlered walker; the Spiked giant until 22 Dec, see version 5), Impending Boom = M6.mp3 (Executioner), The Dread = M8.mp3 (Hands on the tree, The Drowned; in no row since version 5), Ossuary 6 - Air = M9.mp3 (The Tall Bell, Grey wraith). Insistent: background loop (M7.mp3, Bride, yd) and Ancient caverns (M10.mp3, Treeline watcher, congusbongus) are CC0.
+
+### Files
+
+| file | name on the sound page / board | page title | author | licence | source page |
+|---|---|---|---|---|---|
+| 101.mp3 | Shrill shriek | 80 CC0 creature SFX | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creature-sfx (zip member: scream_01.ogg) |
+| 103.mp3 | Thin scream | High pitch scream sounds(2) | pauliuw | CC0 1.0 (public domain dedication) | https://opengameart.org/content/high-pitch-scream-sounds2 |
+| 104.mp3 | Long female scream | Female high-pitched scream SFX | WuxiaScrub | CC0 1.0 (public domain dedication) | https://opengameart.org/content/female-high-pitched-scream-sfx |
+| 105.mp3 | Short female scream | Female high-pitched scream SFX | WuxiaScrub | CC0 1.0 (public domain dedication) | https://opengameart.org/content/female-high-pitched-scream-sfx |
+| 107.mp3 | Evil screech | Evil Screech 1 | Nocturnal_Vanguard | CC0 1.0 (public domain dedication) | https://opengameart.org/content/evil-screech-1 |
+| 108.mp3 | Evil cackle | Evil Cackle Laugh 1 | Nocturnal_Vanguard | CC0 1.0 (public domain dedication) | https://opengameart.org/content/evil-cackle-laugh-1 |
+| 109.mp3 | Witch cackle | Witch Cackle | AntumDeluge | CC0 1.0 (public domain dedication) | https://opengameart.org/content/witch-cackle |
+| 111.mp3 | Thin snarl A | 16 Monster Growls | StarNinjas | CC0 1.0 (public domain dedication) | https://opengameart.org/content/16-monster-growls (zip member: monster.16.ogg) |
+| 112.mp3 | Thin snarl B | 16 Monster Growls | StarNinjas | CC0 1.0 (public domain dedication) | https://opengameart.org/content/16-monster-growls (zip member: monster.9.ogg) |
+| 114.mp3 | Thin snarl D | 16 Monster Growls | StarNinjas | CC0 1.0 (public domain dedication) | https://opengameart.org/content/16-monster-growls (zip member: monster.7.ogg) |
+| 116.mp3 | Quick hiss | 80 CC0 creture SFX #2 | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creture-sfx-2 (zip member: attack_03.ogg) |
+| 117.mp3 | Long hiss | 80 CC0 creture SFX #2 | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creture-sfx-2 (zip member: attack_04.ogg) |
+| 118.mp3 | Alien hiss | Alien Sounds | EZduzziteh | CC0 1.0 (public domain dedication) | https://opengameart.org/content/alien-sounds-0 |
+| 119.mp3 | Raspy snarl | Monster snarls | Darsycho | CC0 1.0 (public domain dedication) | https://opengameart.org/content/monster-snarls |
+| 120.mp3 | Rough snarl | Monster snarls | Darsycho | CC0 1.0 (public domain dedication) | https://opengameart.org/content/monster-snarls |
+| 123.mp3 | Ghoul rasp | Hungry ghoul | Darsycho | CC0 1.0 (public domain dedication) | https://opengameart.org/content/hungry-ghoul |
+| 125.mp3 | Deep beast growl | Silent beast growls(4) | pauliuw | CC0 1.0 (public domain dedication) | https://opengameart.org/content/silent-beast-growls4 |
+| 126.mp3 | Beast growl B | Silent beast growls(4) | pauliuw | CC0 1.0 (public domain dedication) | https://opengameart.org/content/silent-beast-growls4 |
+| 127.mp3 | Beast growl C | Silent beast growls(4) | pauliuw | CC0 1.0 (public domain dedication) | https://opengameart.org/content/silent-beast-growls4 |
+| 128.mp3 | Very deep growl | 80 CC0 creature SFX | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creature-sfx (zip member: monster_04.ogg) |
+| 129.mp3 | Low monster growl | 80 CC0 creature SFX | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creature-sfx (zip member: monster_07.ogg) |
+| 130.mp3 | Deep grunt A | 80 CC0 creture SFX #2 | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creture-sfx-2 (zip member: grunt_07.ogg) |
+| 131.mp3 | Deep grunt B | 80 CC0 creture SFX #2 | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creture-sfx-2 (zip member: grunt_09.ogg) |
+| 132.mp3 | Big roar A | 80 CC0 creture SFX #2 | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creture-sfx-2 (zip member: roar_04.ogg) |
+| 133.mp3 | Big roar B | 80 CC0 creture SFX #2 | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creture-sfx-2 (zip member: roar_05.ogg) |
+| 134.mp3 | Long deep roar | CC0 Deep Monster Roar | trazzz123 | CC0 1.0 (public domain dedication) | https://opengameart.org/content/cc0-deep-monster-roar |
+| 135.mp3 | Troll roar A | Big scary troll sounds | Darsycho | CC0 1.0 (public domain dedication) | https://opengameart.org/content/big-scary-troll-sounds |
+| 136.mp3 | Troll roar B | Big scary troll sounds | Darsycho | CC0 1.0 (public domain dedication) | https://opengameart.org/content/big-scary-troll-sounds |
+| 137.mp3 | Troll mutter | Big scary troll sounds | Darsycho | CC0 1.0 (public domain dedication) | https://opengameart.org/content/big-scary-troll-sounds |
+| 139.mp3 | Rumble breath | horror breathing | primbal | CC0 1.0 (public domain dedication) | https://opengameart.org/content/horror-breathing |
+| 147.mp3 | Ghost moan A | Ghost Monster Voice Moaning & Growling | qubodup | CC0 1.0 (public domain dedication) | https://opengameart.org/content/ghost-monster-voice-moaning-growling (zip member: qubodup-GhostMoan02.mp3) |
+| 148.mp3 | Ghost moan B | Ghost Monster Voice Moaning & Growling | qubodup | CC0 1.0 (public domain dedication) | https://opengameart.org/content/ghost-monster-voice-moaning-growling (zip member: qubodup-GhostMoan03.mp3) |
+| 150.mp3 | Ghost mutter | Ghostmonster sounds | iletzy | CC0 1.0 (public domain dedication) | https://opengameart.org/content/ghostmonster-sounds |
+| 151.mp3 | Distant boom | Muffled Distant Explosion | NenadSimic | CC0 1.0 (public domain dedication) | https://opengameart.org/content/muffled-distant-explosion |
+| 154.mp3 | Ambient horror drone | Ambient horror | techiew | CC0 1.0 (public domain dedication) | https://opengameart.org/content/ambient-horror |
+| 155.mp3 | Ghost breath | Ghost breath | qubodup | CC0 1.0 (public domain dedication) | https://opengameart.org/content/ghost-breath |
+| 163.mp3 | Wet squelch | 80 CC0 creture SFX #2 | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creture-sfx-2 (zip member: slime_01.ogg) |
+| 164.mp3 | Heavy stomp | 80 CC0 creture SFX #2 | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creture-sfx-2 (zip member: stomp_01.ogg) |
+| 166.mp3 | Low quake hit | NHFEA: Sound | Roars Games | CC0 1.0 (public domain dedication) | https://opengameart.org/content/nhfea-sound (zip member: as_r_quake.wav) |
+| 167.mp3 | Hard hit | 100 CC0 SFX #2 | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/100-cc0-sfx-2 (zip member: sfx100v2_hit_02.ogg) |
+| 168.mp3 | Break impact | 5 break, crunch impacts | Independent.nu; (Submitted by qubodup ) | CC0 1.0 (public domain dedication) | https://opengameart.org/content/5-break-crunch-impacts |
+| 170.mp3 | Bite B | 80 CC0 creature SFX | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creature-sfx (zip member: eat_03.ogg) |
+| 171.mp3 | Snap attack | 80 CC0 creture SFX #2 | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creture-sfx-2 (zip member: attack_01.ogg) |
+| 172.mp3 | Hiss attack | 80 CC0 creture SFX #2 | rubberduck | CC0 1.0 (public domain dedication) | https://opengameart.org/content/80-cc0-creture-sfx-2 (zip member: attack_02.ogg) |
+| 173.mp3 | Crunch A | 7 Eating Crunches | StarNinjas | CC0 1.0 (public domain dedication) | https://opengameart.org/content/7-eating-crunches (zip member: crunch.5.ogg) |
+| 174.mp3 | Crunch B | 7 Eating Crunches | StarNinjas | CC0 1.0 (public domain dedication) | https://opengameart.org/content/7-eating-crunches (zip member: crunch.1.ogg) |
+| 175.mp3 | Crunch C | 7 Eating Crunches | StarNinjas | CC0 1.0 (public domain dedication) | https://opengameart.org/content/7-eating-crunches (zip member: crunch.3.ogg) |
+| 176.mp3 | Deep bone break A | Deep Bone Crack/Break SFX | Zane Little Music | CC0 1.0 (public domain dedication) | https://opengameart.org/content/deep-bone-crackbreak-sfx (zip member: Deep Break 1.wav) |
+| 177.mp3 | Deep bone break B | Deep Bone Crack/Break SFX | Zane Little Music | CC0 1.0 (public domain dedication) | https://opengameart.org/content/deep-bone-crackbreak-sfx (zip member: Deep Break 6.wav) |
+| 178.mp3 | Deep bone break C | Deep Bone Crack/Break SFX | Zane Little Music | CC0 1.0 (public domain dedication) | https://opengameart.org/content/deep-bone-crackbreak-sfx (zip member: Deep Break 8.wav) |
+| M4.mp3 (excerpt) | Zombie Chase | Zombie Chase | Kevin MacLeod | Creative Commons Attribution 4.0 (CC BY 4.0) | https://incompetech.com/music/royalty-free/music.html |
+| M6.mp3 (excerpt) | Impending Boom | Impending Boom | Kevin MacLeod | Creative Commons Attribution 4.0 (CC BY 4.0) | https://incompetech.com/music/royalty-free/music.html |
+| M7.mp3 (excerpt) | Insistent Loop | Insistent: background loop | yd | CC0 1.0 (public domain dedication) | https://opengameart.org/content/insistent-background-loop |
+| M8.mp3 (excerpt) | The Dread | The Dread | Kevin MacLeod | Creative Commons Attribution 4.0 (CC BY 4.0) | https://incompetech.com/music/royalty-free/music.html |
+| M9.mp3 (excerpt) | Ossuary 6 Air | Ossuary 6 - Air | Kevin MacLeod | Creative Commons Attribution 4.0 (CC BY 4.0) | https://incompetech.com/music/royalty-free/music.html |
+| M10.mp3 (excerpt) | Ancient Caverns | Ancient caverns (horror ambient loop) | congusbongus | CC0 1.0 (public domain dedication) | https://opengameart.org/content/ancient-caverns-horror-ambient-loop |
+
+## Monster sounds, table version 4 (the board of 22 Dec; `mon/`)
+
+Four more web sounds are in use, all from `soundweb/prev/` and all CC0 or public domain: no attribution is required (credit is given here as a courtesy). `p36.mp3` ("Yeti snarl", id 57) is from the horror packs supplied by the maker of this game. The in-game chase loops `h_chase2/3/4.mp3` are unchanged files; only the table now says where each one loops.
+
+| file | name on the sound page / board | page title | author | licence | source page |
+|---|---|---|---|---|---|
+| 106.mp3 | Horror scream long | Horror scream1 | Vinrax | CC0 1.0 (public domain dedication) | https://opengameart.org/content/horror-scream1 |
+| 140.mp3 | Fog horn A | Fog signal Bremerhaven | Tvabutzku1234 (Wikimedia Commons user) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Fog_signal_Bremerhaven.ogg |
+| 145.mp3 | Brass flutter | Trombone-fluttertounging | Jaser 12345 | Public domain | https://commons.wikimedia.org/wiki/File:Trombone-fluttertounging.ogg |
+| 146.mp3 | Gross foghorn | Foghorn Kinda Gross | Musheran | CC0 1.0 (public domain dedication) | https://opengameart.org/content/foghorn-kinda-gross |
+| 149.mp3 | Ghost moan C | Ghost Monster Voice Moaning & Growling | qubodup | CC0 1.0 (public domain dedication) | https://opengameart.org/content/ghost-monster-voice-moaning-growling (zip member: qubodup-GhostMoan01.mp3) |
+
+## Chained one, heavy chain sounds (`mon/c_chain_*.mp3`, 22 Dec 2026)
+
+All eleven files are changed: pitched down (by 18-30 %), cut, layered with a synthetic iron thud and ring (made by a script, no source) and given a little room. Sources are CC0, so no attribution is required; credit is given as a courtesy.
+
+| file | made from | page title | author | licence | source page |
+|---|---|---|---|---|---|
+| c_chain_drag1/2/3, clank1/2/3, taut, burst, dragloop, run, far | Clanking_Chains.wav (changed: pitched, layered, cut) | Clanking Chains | Dma62 (Wikimedia Commons user) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Clanking_Chains.wav |
+| c_chain_drag1/2/3, burst, dragloop, run, far | scrape-1 to scrape-8 (changed: pitched, filtered, layered, cut) | Scrapes | antumdeluge | CC0 1.0 (public domain dedication) | https://opengameart.org/content/scrapes |
+
+## Monster sounds, table version 5 (the music and scream picks of 22 Dec 2026, evening; `mon/`)
+
+### Attribution required (CC BY 4.0, Soularflair, Free Music Archive)
+
+```
+"Eviscerate (industrial, electronica, experimental)"
+Soularflair (Free Music Archive), album "CC-BY FREE TO USE FOR ANYTHING"
+Licensed under Creative Commons: By Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+Changed: excerpt, looped (folded to mono)
+```
+
+### Files
+
+| file | name on the sound page / board | page title | author | licence | source page |
+|---|---|---|---|---|---|
+| P_eviscerate.mp3 (excerpt, looped, mono; Spiked giant) | P Eviscerate | Eviscerate (industrial, electronica, experimental) | Soularflair | Creative Commons Attribution 4.0 (CC BY 4.0) | https://freemusicarchive.org/music/Soularflair/cc-by-free-to-use-for-anything-1/eviscerate-industrial-electronica-experimental/ |
+| 222.mp3 (excerpt, louder, mono; minotaur) | 3 Demon torn roar scream | Monster screams.wav | gpag1 | CC0 (public domain dedication), listed as thanks | https://freesound.org/people/gpag1/sounds/391552/ |
+| 223.mp3 (excerpt, louder, mono; witch, bride, The Drowned) | 6 Banshee harmonic scream | HorrifyingScreams.wav | HugoLuman | CC0 (public domain dedication), listed as thanks | https://freesound.org/people/HugoLuman/sounds/178058/ |
+
+`J_swarm.mp3` (spider) and `G_heart.mp3` (chained one, The Drowned) are our own tracks, made from the horror packs supplied by the maker of this game: no attribution needed. `104.mp3` and `111.mp3` are in no row since this version.
+
+## Tree of the fused, the voices (`mon/d_moans.mp3`, 29 Dec 2026)
+
+One file with 45 pieces of adult weeping and groaning. All changed: stretched, pitched down, filtered, cut, partly roughened, mixed to one channel. The three breath pieces (and the breath under the voices) are made by a script, no source.
+
+### Attribution required (CC BY 3.0)
+
+```
+"Man Crying" (Freesound: "Man Crying and Whimmering.flac") by Iwan "qubodup" Gabovitch, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), changed. https://commons.wikimedia.org/wiki/File:Man_Crying_.ogg
+"Male crying and weeping" by jacobmathiassen, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), changed. https://commons.wikimedia.org/wiki/File:Male_crying_and_weeping.ogg
+```
+
+### CC0 (no credit needed, given as thanks)
+
+| pieces | made from | author | source page |
+|---|---|---|---|
+| women, low (f1-f15) and high crying (h1-h12, less pitched down than the low ones) | Cry of woman | AlucardsBride | https://commons.wikimedia.org/wiki/File:Cry_of_woman.ogg |
+| men m6, m7, m9, m12 | Undead moans | AntumDeluge | https://opengameart.org/content/undead-moans |
