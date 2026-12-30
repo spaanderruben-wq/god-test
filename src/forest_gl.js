@@ -222,7 +222,7 @@ void main(){
   vec3 p = aPos * s; p.xz *= mix(aI2.z, 1., aK.x < .5 ? 0. : .7);
   float lyx = p.x${lt(`, rr = length(p.xz)`)};
   p = vec3(c * p.x - sn * p.z, p.y, sn * p.x + c * p.z);
-  p.xz += aI2.xy * max(p.y, 0.);
+  ${en(`float fa = length(aI2.xy); vec2 fd = fa > 5. ? aI2.xy / fa : vec2(0.); if (fa > 5.) {   fa -= 10.; float cf = cos(fa), sf = sin(fa), al = dot(p.xz, fd); p.xz += fd * (al * cf + p.y * sf - al); p.y = p.y * cf - al * sf; } else `)}p.xz += aI2.xy * max(p.y, 0.);
 ${lt(`
   if (uWind.z > 0.) { float ph = uTime * 2. + aI0.x * .31 + aI0.z * .17, hh = max(p.y, 0.);
     p.xz += uWind.xy * (uWind.z * (hh * hh * .00055 * (.45 + .55 * sin(ph)) + aK.y * (.03 + .05 * sin(ph * 2.7 + hh * .6)))); }
@@ -233,7 +233,7 @@ ${lt(`  vLt = 1.;
   if (uLt.w > 0.) {
     if (aK.x < .5 && aI1.w < .5) { vec2 ax = aI0.xz + aI2.xy * max(p.y, 0.), q = normalize(vec2(-uLtQ.y, uLtQ.x) + 1e-5) * (min(rr, .6) + .3); vLt = .5 * (ltV(ax + q, vP.y, .3) + ltV(ax - q, vP.y, .3)); }
     else vLt = ltV(vP.xz, vP.y, aI1.z > 1.5 ? -.2 : .8); }
-`)}  vec3 n = aNrm; n = vec3(c * n.x - sn * n.z, n.y, sn * n.x + c * n.z); vN = n;
+`)}  vec3 n = aNrm; n = vec3(c * n.x - sn * n.z, n.y, sn * n.x + c * n.z);${en(` if (fd != vec2(0.)) { float cf = cos(fa), sf = sin(fa), al = dot(n.xz, fd); n.xz += fd * (al * cf + n.y * sf - al); n.y = n.y * cf - al * sf; }`)} vN = n;
   vUV = aUV; vKind = aK.x; vLocalY = aPos.y * s; vI1 = aI1; vBaseY = aI0.y + .15;
   gl_Position = uVP * vec4(vP, 1.);
 }`;
@@ -1032,10 +1032,10 @@ void main(){ float b = smoothstep(uE.x, uE.y, length(vec2(vP.x, vP.y * uE.z))) *
         const cell = land.cell(ci % NC, ci / NC | 0); let ti = ci * 97;
         for (const t of cell.trees) {
           ti++; const tt = TT[t[5]], h = tt.H * t[4];
-          const d = Math.hypot(t[0] - eye[0], t[2] - eye[2]); if (d > lim) continue; const K = HE ? HE.sink(t[0], t[2], h) : HZ; if (K[0] >= h) continue;
+          const d = Math.hypot(t[0] - eye[0], t[2] - eye[2]); if (d > lim) continue; const FE = st.fell ? st.fell.at(t) : null, K = HE ? HE.sink(t[0], t[2], h) : FE || HZ; if (K[0] >= h) continue;
           if (camTun > 3 && !RDS.tunSees(tcq[0], tcq[1], t[0], t[2])) continue;
           if (skipDeep && t[9] > 20 && (t[1] + h - eye[1]) * (d - t[9]) < (t[1] + 19 - eye[1]) * d) continue;
-          if (!vis(t[0], t[1] + h * .5, t[2], h * .55 + 3)) continue;
+          if (!vis(t[0], t[1] + h * .5, t[2], FE ? h * 1.3 : h * .55 + 3)) continue;
           const lod = d < L0 * (tt.k === 'young' ? 1.25 : 1) ? 0 : d < L1 ? 1 : 2;
           push(TB[t[5]][lod], t[0], land.Hw(t[0], t[2]) - .15 - Math.max(0, K[0]), t[2], t[3], t[4], (ti * .618 + t[0] * .013) % 1, tt.k === 'pine' ? 1 : 0, 0, t[6] + K[1], t[7] + K[2], t[8]); info.lod[lod]++; nT++;
         }
