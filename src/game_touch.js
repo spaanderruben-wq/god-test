@@ -2,7 +2,7 @@
   const F = window.FOREST, c = document.getElementById('c'); if (!F || !c) return;
   c.addEventListener('webglcontextlost', e => { e.preventDefault(); const S = F.state, G = window.GAME; if (!S || !G || G.state !== 'play' || F.lostGL) return; F.lostGL = true; const d = document.createElement('div'); d.dataset.rec = 'own';
     d.style.cssText = 'position:fixed;left:0;top:0;right:0;bottom:0;z-index:65;background:#000;display:flex;align-items:center;justify-content:center;text-align:center;font:20px/1.7 Palatino,"Palatino Linotype",Georgia,serif;color:#c9d3e0;padding:0 24px;cursor:pointer';
-    d.innerHTML = '<div>The picture was lost.<br><span style="font-size:15px;opacity:.7">Tap to go on from here.</span></div>'; const go = () => { const q = new URLSearchParams(location.search); q.set('play', '1'); q.set('x', S.x.toFixed(1)); q.set('z', S.z.toFixed(1)); q.set('yaw', (S.yaw * 180 / Math.PI).toFixed(0)); location.href = location.pathname + '?' + q; };
+    d.innerHTML = '<div>The picture was lost.<br><span style="font-size:15px;opacity:.7">' + (window.ENDING_ONLY ? 'Tap to start again.' : 'Tap to go on from here.') + '</span></div>'; const go = () => { const q = new URLSearchParams(location.search); q.set('play', '1'); q.set('x', S.x.toFixed(1)); q.set('z', S.z.toFixed(1)); q.set('yaw', (S.yaw * 180 / Math.PI).toFixed(0)); location.href = location.pathname + '?' + q; };
     d.addEventListener('click', go); d.addEventListener('touchend', go); document.body.appendChild(d); });
   if (!(navigator.maxTouchPoints > 0)) return;
   const ring = document.createElement('div'), knob = document.createElement('div'); ring.dataset.rec = knob.dataset.rec = 'own';
