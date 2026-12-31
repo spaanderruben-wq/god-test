@@ -47,6 +47,10 @@ vec3 hellSky(vec3 vd){
   vec3 c = (vec3(.26, .030, .0045) * exp(-e * 5.) + vec3(.022, .0026, .0016)) * (.3 + 1.4 * smoothstep(.36, .64, n)); c += vec3(.17, .018, .0025) * smoothstep(.52, .7, n) * exp(-e * 2.4); c *= mix(1., .3, smoothstep(.35, 1., e));
   float rh = .012 + .15 * smoothstep(.36, .68, textureLod(uNoise, h * .16 + .1, 0.).r) + .030 * textureLod(uNoise, h * 1.1, 0.).g + .012 * textureLod(uNoise, h * 5., 0.).b;
   return mix(c, mix(HFOG, vec3(.010, .0016, .0012), smoothstep(-.01, .06, y)), smoothstep(rh + .003, rh - .003, y)); }
+vec3 dawnFog(vec3 vd){ vec2 h = normalize(vd.xz + 1e-5), s = normalize(uHellO.xz + 1e-5); float a = max(dot(vd, normalize(uHellO.xyz)), 0.); return mix(vec3(.40, .33, .34), vec3(.92, .54, .27), pow(.5 + .5 * dot(h, s), 3.)) + vec3(1., .60, .24) * (.30 * exp((a - 1.) * 40.) + .20 * exp((a - 1.) * 7.)) + vec3(.26, -.02, .02) * 4. * uHell.w * (1. - uHell.w);   }
+vec3 dawnSky(vec3 vd){ float y = max(vd.y, 0.), a = dot(vd, normalize(uHellO.xyz)); vec3 c = mix(mix(dawnFog(vd), vec3(.62, .47, .42), smoothstep(.02, .16, y) * .75), vec3(.12, .27, .55), smoothstep(.07, .48, y));
+  vec2 q = vd.xz / (y + .14); float n = textureLod(uNoise, q * vec2(.030, .052) + uTime * .0006, 0.).r * .62 + textureLod(uNoise, q * .13 + .3, 0.).g * .38; c = mix(c, vec3(1.05, .72, .50) * (.75 + .5 * pow(max(a, 0.), 6.)), smoothstep(.54, .78, n) * .42 * smoothstep(.03, .16, y));
+  return c + vec3(1.3, 1.02, .66) * (smoothstep(.99935, .99965, a) * 3. + exp((a - 1.) * 700.) * .6); }
 vec3 hellAt(vec3 alb, vec3 n, vec3 p){ if (uHell.z <= 0.) return vec3(0.); return alb * vec3(1., .19, .032) * uHell.z * (.6 - .4 * n.y) * exp(-max(p.y - uHellO.y, 0.) * .17); }
 `)}
 float flashI(vec3 n, vec3 p){
@@ -116,6 +120,7 @@ vec3 fogColAt(vec3 vd, vec3 p, float pocket){
     float band = (.42 + .58 * smoothstep(-.4, -.02, vd.y)) * (1. - .62 * smoothstep(.03, .5, vd.y));
     fc *= mix(1., band * (.62 + .76 * wisp), uBrK); }
 ${en(`  if (uHell.x > 0.) return mix(fc * uAdapt, HFOG, uHell.x);
+  if (uHell.w > 0.) return mix(fc * uAdapt, dawnFog(vd), uHell.w);
 `)}  return fc * uAdapt;
 }
 vec3 scatter(vec3 vd, float D, float gEnd){
@@ -758,6 +763,7 @@ void main(){
 ${lt(`  if (uLt.w > 0.) { sky += ltSky(vd, cl); fc += ltFog(vd, 60.) * ltShape(fc); }
 `)}  vec3 c = addLin(mix(enc(sky), enc(fc * mix(1., uMeadowDim * 1.3, (1. - uFieldK) * land(uCam.xz + normalize(vd.xz + 1e-5) * min(30. / max(vd.y, .05), 42.)).g)), max(1. - exp(-tau), (1. - uFieldK) * .9)), scatter(vd, 60., uGround0));
 ${en(`  if (uHell.x > 0.) c = mix(c, enc(hellSky(vd)), uHell.x);
+  if (uHell.w > 0.) c = mix(c, enc(dawnSky(vd)), uHell.w);
 `)}  o = outColor(c, 1.);
 }`;
   const LT_VS = `#version 300 es
@@ -1083,7 +1089,7 @@ void main(){ float b = smoothstep(uE.x, uE.y, length(vec2(vP.x, vP.y * uE.z))) *
         { const L = st.lt, k = L ? L.k : 0; U.uLt && gl.uniform4f(U.uLt, L ? L.d[0] : 0, L ? L.d[1] : 1, L ? L.d[2] : 0, k); u1('uSee', k > 0 ? L.see : 1); U.uLtSh && gl.uniform1i(U.uLtSh, 10);
           if (k > 0) { u3('uLtCol', L.col); u3('uLtFog', L.fog); U.uLtP && gl.uniform4f(U.uLtP, ltRef[0], ltRef[1], 1 / LTM, ltRef[2]); U.uLtQ && gl.uniform2f(U.uLtQ, L.d[0] / L.d[1], L.d[2] / L.d[1]); U.uLtE && gl.uniform2f(U.uLtE, LT_DEC[0], LT_DEC[1]); } }
         if (U.uMz) { const z = st.mz; gl.uniform4f(U.uMz, z ? z.p[0] : 0, z ? z.p[1] : 0, z ? z.p[2] : 0, z ? z.k : 0); z && u3('uMzC', z.c); U.uMzS && gl.uniform1i(U.uMzS, 22); }
-        if (ENDG) { U.uHell && gl.uniform4f(U.uHell, HE ? HE.k : 0, HE ? HE.open : 0, HE ? HE.glow : 0, 0); if (HE) { U.uHellO && gl.uniform4f(U.uHellO, HE.o[0], HE.o[1], HE.o[2], 0); U.uHellU && gl.uniform2f(U.uHellU, HE.u[0], HE.u[1]); } U.uHellT && gl.uniform1i(U.uHellT, 23); }
+        if (ENDG) { U.uHell && gl.uniform4f(U.uHell, HE ? HE.k : 0, HE ? HE.open : 0, HE ? HE.glow : 0, st.dawn || 0); if (st.dawn && U.uHellO) gl.uniform4f(U.uHellO, st.sun[0], st.sun[1], st.sun[2], 0); if (HE) { U.uHellO && gl.uniform4f(U.uHellO, HE.o[0], HE.o[1], HE.o[2], 0); U.uHellU && gl.uniform2f(U.uHellU, HE.u[0], HE.u[1]); } U.uHellT && gl.uniform1i(U.uHellT, 23); }
       };
       gl.disable(gl.CULL_FACE);
       const glassQ = [], crestQ = [];
